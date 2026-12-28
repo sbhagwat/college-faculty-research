@@ -47,12 +47,12 @@
   {
     "school": "Columbia University",
     "faculty": [],
-    "_error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiFLuZoxCFrBS38qrUutV, path: /v1/messages, type: invalid_request_error)"
+    "_error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiUgwAK2Gndd97Uxr9wRR, path: /v1/messages, type: invalid_request_error)"
   },
   {
     "school": "UMass Amherst",
     "faculty": [],
-    "_error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiFLuZniUGFrebZPWGf1e, path: /v1/messages, type: invalid_request_error)"
+    "_error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiUgwAKGN6cR58na6xJYJ, path: /v1/messages, type: invalid_request_error)"
   },
   {
     "school": "UC San Diego",
@@ -118,7 +118,7 @@
   {
     "school": "Boston University",
     "faculty": [],
-    "_error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiFLuZpwhxmFHpjK1QUqq, path: /v1/messages, type: invalid_request_error)"
+    "_error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiUgwAJ2cMBLndonHT2qB, path: /v1/messages, type: invalid_request_error)"
   },
   {
     "school": "Cal Poly San Luis Obispo",
@@ -245,7 +245,7 @@
   {
     "school": "Carnegie Mellon University",
     "faculty": [],
-    "_error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiFLuZqSV2QbkBbg8mHmw, path: /v1/messages, type: invalid_request_error)"
+    "_error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiUgwAJmw3VpEXVF88J5Y, path: /v1/messages, type: invalid_request_error)"
   },
   {
     "school": "Georgia Institute of Technology",
@@ -393,12 +393,12 @@
   {
     "school": "Northeastern University",
     "faculty": [],
-    "_error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiFLuaojLKiSP5MYuS4XL, path: /v1/messages, type: invalid_request_error)"
+    "_error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiUgwBJ3uyj4oTJ1Xyzb9, path: /v1/messages, type: invalid_request_error)"
   },
   {
     "school": "New York University",
     "faculty": [],
-    "_error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiFLuapitiTiFxoW4pDSN, path: /v1/messages, type: invalid_request_error)"
+    "_error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiUgwBJYy7468MrRxzvmJ, path: /v1/messages, type: invalid_request_error)"
   },
   {
     "school": "Tufts University",
